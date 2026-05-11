@@ -390,7 +390,7 @@ Otherwise, it returns the stored status.
 
 ## Doctors Table
 
-![Doctors Table](./screenshots/doctor_table.png)
+![Doctors Table](./screenshots/DB/doctor_table.png)
 
 ---
 
